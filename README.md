@@ -420,4 +420,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 **© 2025 Quantum Banking. Secure • Reliable • Advanced**
 
-For support or questions, please create an issue in the repository.
+For support or questions, please create an issue in the repository
